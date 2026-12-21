@@ -1,4 +1,4 @@
-package _002_LANG_FUNDAMENTALS._005_LANG_FUNDAMENTAL_CLASS_5._022_Chaining_Method;
+package _002_LANG_FUNDAMENTALS._005_LANG_FUNDAMENTAL_CLASS_5._023_Chaining_Method_2;
 
 class student{
     String name;
@@ -6,19 +6,19 @@ class student{
     boolean isAdult;
     char grade;
 
-    // default constructor calls parameterized constructor 4
+    // default constructor calls parameterized constructor 1
     student(){
-        this(null,0,false,'\u0000');
+        this(null);
     }
 
-    // parameterized constructor 1 calls parameterized constructor 4
+    // parameterized constructor 1 calls parameterized constructor 2
     student(String name){
-        this(name,0,false,'\u0000');
+        this(name,0);
     }
 
-    // parameterized constructor 2 calls parameterized constructor 4
+    // parameterized constructor 2 calls parameterized constructor 3
     student(String name,int age){
-        this(name,age,false,'\u0000');
+        this(name,age,false);
     }
 
     // parameterized constructor 3 calls parameterized constructor 4
