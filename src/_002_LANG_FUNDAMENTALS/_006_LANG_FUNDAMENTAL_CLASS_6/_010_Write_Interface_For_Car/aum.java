@@ -1,6 +1,10 @@
 package _002_LANG_FUNDAMENTALS._006_LANG_FUNDAMENTAL_CLASS_6._010_Write_Interface_For_Car;
 
 interface Car{
+    int wheel=4; // JVM read as -> "public static final int wheel = 4;"
+    public static final String name="luxury";
+    // ye jo uper dono interface variables hai ab inko koi bhi change nahi kar sakta
+
     // compulsary to have all of the methods are abstarct methods
 
     void brake(); // JVM read as "public abstract void brake();"
@@ -40,6 +44,11 @@ class Audi implements Car{
 
 public class aum {
     public static void main(String[] args) {
+
+        System.out.println("Car wheel = "+Car.wheel);
+        System.out.println("Car name = "+Car.name);
+
+        System.out.println();
 
         BMW b=new BMW();
         b.brake();
